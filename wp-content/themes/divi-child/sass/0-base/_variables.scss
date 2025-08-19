@@ -1,0 +1,38 @@
+$img: '../images/';
+
+$breakpoints: (
+  xxs: 320px,
+  xxss: 375px,
+  xs: 480px,
+  sss: 600px,
+  ss: 731px,
+  s: 769px,
+  m: 992px,
+  mm: 981px,
+  ll: 1100px,
+  l: 1201px,
+  lx: 1301px,
+  xl: 1401px,
+  xll: 1501px,
+  xxl: 1601px,
+  xxll: 1700px,
+  xxxl: 1801px,
+  sl: 2000px,
+);
+
+// SIZING
+$base: 62.5%;
+
+// COLOR
+$prim: #651529;
+$sec: #0d1878;
+$default: inherit;
+$white: #fff;
+
+//FONTS
+$font-fallback: Helvetica,Arial,sans-serif;
+$f-header: 'Poppins';
+$f-default: 'Poppins';
+
+//SPACING
+$mbottom: 15px;
